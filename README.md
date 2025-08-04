@@ -35,4 +35,4 @@ Week 1/Assignment/
 
 ## 📧 Contact
 
-For questions or suggestions,
+For questions or suggestions, email: [support@KidameGebeya.com](mailto:support@KidameGebeya.com)
